@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<!-- saved from url=(0105)file:///C:/Users/saskia%20mutiara/Documents/praktikum2/pizza.html/prak2_kelompok_2_desainuiux_pemweb.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Pemesanan Barang</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eee;
+    padding: 20px;
+    margin: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid #333;
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    border: 2px solid #333;
+    margin-bottom: 35px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+    font-size: 20px;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 35px;
+}
+
+.upload img {
+    width: 220px;
+    height: 230px;
+    border: 2px solid #333;
+    object-fit: contain;
+    margin-bottom: 25px;
+}
+
+.upload label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 165px 1fr;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-row label {
+    font-size: 20px;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    border: 2px solid #555;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 160px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.note {
+    font-size: 18px;
+    margin: 25px 0;
+}
+
+.checkboxes {
+    margin-left: 180px;
+    margin-bottom: 25px;
+}
+
+.checkboxes label {
+    display: block;
+    font-size: 20px;
+    color: #397c53;
+    margin-bottom: 12px;
+}
+
+.checkboxes input {
+    width: 18px;
+    height: 18px;
+}
+
+.generate {
+    display: block;
+    margin: 30px auto 10px;
+    padding: 15px 28px;
+    color: white;
+    background: #006400;
+    border: 1px solid #003d00;
+    border-radius: 6px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .content { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .checkboxes { margin-left: 0; }
+    h1 { font-size: 28px; }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>Form Pemesanan Barang</h1>
+
+<nav>
+    <a href="file:///C:/Users/saskia%20mutiara/Documents/praktikum2/pizza.html/prak2_kelompok_2_desainuiux_pemweb.html#">Home</a>
+    <a href="file:///C:/Users/saskia%20mutiara/Documents/praktikum2/pizza.html/prak2_kelompok_2_desainuiux_pemweb.html#">Generate Link</a>
+    <a href="file:///C:/Users/saskia%20mutiara/Documents/praktikum2/pizza.html/prak2_kelompok_2_desainuiux_pemweb.html#">Transaction History</a>
+    <a href="file:///C:/Users/saskia%20mutiara/Documents/praktikum2/pizza.html/prak2_kelompok_2_desainuiux_pemweb.html#">Policy</a>
+    <a href="file:///C:/Users/saskia%20mutiara/Documents/praktikum2/pizza.html/prak2_kelompok_2_desainuiux_pemweb.html#">Logout</a>
+</nav>
+
+<form id="orderForm">
+<div class="content">
+
+<div class="upload">
+    <img id="preview" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='230'%3E%3Crect width='100%25' height='100%25' fill='white' stroke='%23333' stroke-width='2'/%3E%3C/svg%3E" alt="Foto barang">
+
+    <label for="picture">Upload Picture:</label>
+    <input type="file" id="picture" accept="image/*">
+</div>
+
+<div class="form-fields">
+
+    <div class="form-row">
+        <label for="title">Title Here:</label>
+        <input type="text" id="title" value="MacBook Air E800" required="">
+    </div>
+
+    <div class="form-row">
+        <label for="description">Description:</label>
+        <textarea id="description" required="">Year : 2009
+
+Model : MacBook Air E800
+
+Condition : Mint</textarea>
+    </div>
+
+    <div class="form-row">
+        <label for="account">Account Number:</label>
+        <input type="text" id="account" value="123-456-789-0" required="">
+    </div>
+
+    <div class="form-row">
+        <label for="bank">Bank:</label>
+        <select id="bank">
+            <option>HSBC</option>
+            <option>BCA</option>
+            <option>BRI</option>
+            <option>BNI</option>
+            <option>Mandiri</option>
+            <option>BSI</option>
+        </select>
+    </div>
+
+    <div class="form-row">
+        <label for="holder">Account Holder:</label>
+        <input type="text" id="holder" value="Nomor Rekening" required="">
+    </div>
+
+    <div class="form-row">
+        <label for="transaction">Transaction:</label>
+        <select id="transaction">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+        </select>
+    </div>
+
+    <p class="note">
+        * If the transaction is for 3 persons,
+        choose 3 from the drop-down list.
+    </p>
+
+    <div class="checkboxes">
+        <label>
+            <input type="checkbox" id="sendPhone" checked="">
+            Send to Mobile Phone
+        </label>
+
+        <label>
+            <input type="checkbox" id="sendEmail" checked="">
+            Send to Email
+        </label>
+    </div>
+
+    <div class="form-row" id="phoneRow">
+        <label for="phone">Send to Mobile Phone:</label>
+        <input type="tel" id="phone" value="0895410059735">
+    </div>
+
+    <div class="form-row" id="emailRow">
+        <label for="email">Send to Email:</label>
+        <input type="email" id="email" value="akmalhaikalrafi@gmail.com">
+    </div>
+
+    <button type="submit" class="generate">
+        Generate Nabr Link
+    </button>
+
+</div>
+</div>
+</form>
+</div>
+
+<script>
+const picture = document.getElementById("picture");
+const preview = document.getElementById("preview");
+
+picture.addEventListener("change", function() {
+    const file = this.files[0];
+    if (file) {
+        preview.src = URL.createObjectURL(file);
+    }
+});
+
+document.getElementById("sendPhone").addEventListener(
+"change", function() {
+    document.getElementById("phoneRow").hidden = !this.checked;
+});
+
+document.getElementById("sendEmail").addEventListener(
+"change", function() {
+    document.getElementById("emailRow").hidden = !this.checked;
+});
+
+document.getElementById("orderForm").addEventListener(
+"submit", function(event) {
+    event.preventDefault();
+    alert("Form berhasil diisi!");
+});
+</script>
+
+
+</body></html>

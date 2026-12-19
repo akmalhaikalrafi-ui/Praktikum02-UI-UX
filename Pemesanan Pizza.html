@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!-- saved from url=(0077)file:///C:/Users/saskia%20mutiara/Documents/praktikum2/Pemesanan%20Pizza.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan Pizza</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f0e5;
+            margin: 30px;
+        }
+
+        form {
+            background-color: white;
+            max-width: 450px;
+            padding: 20px;
+            border: 1px solid #ccc;
+        }
+
+        h2 {
+            font-size: 22px;
+        }
+
+        label {
+            display: inline-block;
+            margin: 6px 0;
+        }
+
+        input, textarea, select {
+            margin-bottom: 8px;
+        }
+
+        fieldset {
+            margin-top: 15px;
+        }
+
+        button {
+            margin-top: 12px;
+            padding: 7px 12px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<form action="file:///C:/Users/saskia%20mutiara/Documents/praktikum2/pizza.html/hasil-pizza.html" method="get">
+
+    <h2>Black Goose Bistro | Pizza-on-Demand</h2>
+
+    <p>
+        Pesan pizza favoritmu! Pilih jenis pizza,
+        topping, dan jumlah yang kamu inginkan.
+    </p>
+
+    <h3>Informasi Pemesan</h3>
+
+    <label>Nama:</label><br>
+    <input type="text" name="nama" required=""><br>
+
+    <label>Alamat:</label><br>
+    <input type="text" name="alamat" required=""><br>
+
+    <label>Nomor Telepon:</label><br>
+    <input type="tel" name="telepon" required=""><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required=""><br>
+
+    <label>Instruksi Pengiriman:</label><br>
+    <textarea name="instruksi" maxlength="400" placeholder="Maksimal 400 karakter"></textarea>
+
+    <fieldset>
+        <legend>Desain Pizza Impianmu</legend>
+
+        <h4>Pilih Kerak Pizza</h4>
+
+        <input type="radio" name="kerak" value="Classic White" required="">
+        Classic White<br>
+
+        <input type="radio" name="kerak" value="Multigrain">
+        Multigrain<br>
+
+        <input type="radio" name="kerak" value="Cheese-stuffed crust">
+        Cheese-stuffed crust<br>
+
+        <input type="radio" name="kerak" value="Gluten-free">
+        Gluten-free<br>
+
+        <h4>Pilih Topping</h4>
+
+        <input type="checkbox" name="topping" value="Red sauce">
+        Red sauce<br>
+
+        <input type="checkbox" name="topping" value="White sauce">
+        White sauce<br>
+
+        <input type="checkbox" name="topping" value="Mozzarella Cheese">
+        Mozzarella Cheese<br>
+
+        <input type="checkbox" name="topping" value="Pepperoni">
+        Pepperoni<br>
+
+        <input type="checkbox" name="topping" value="Mushrooms">
+        Mushrooms<br>
+
+        <input type="checkbox" name="topping" value="Peppers">
+        Peppers<br>
+
+        <input type="checkbox" name="topping" value="Anchovies">
+        Anchovies<br>
+
+        <h4>Jumlah Pizza</h4>
+
+        <label>Berapa banyak pizza?</label>
+        <input type="number" name="jumlah" min="1" max="10" value="1" required="">
+    </fieldset>
+
+    <button type="submit">Bring me a pizza!</button>
+    <button type="reset">Reset</button>
+
+</form>
+
+
+</body></html>
